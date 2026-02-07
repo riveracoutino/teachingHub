@@ -1,0 +1,2 @@
+window['cmsg']['assets'] = window['cmsg']['assets'] || {};
+window['cmsg']['assets']["es-419"] = Object.assign(window['cmsg']['assets']["es-419"] || {}, {"23019":{"js":["167b0522f809795d.strings.js"],"css":[]},"72719":{"js":["1e0441ba5f0b03ba.strings.js"],"css":[]}});
