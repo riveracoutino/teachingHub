@@ -1,0 +1,180 @@
+/* Keep the motion control on the opposite side of the floating shortcut. */
+.hero-universe .motion-toggle { left: 0; right: auto; }
+.hero-universe .label-bottom { font-size: .75rem; letter-spacing: .65px; }
+@media (max-width: 420px) {
+  .hero-universe .label-bottom { left: 45px; transform: none; white-space: normal; line-height: 1.35; }
+}
+/* El inicio y el orientador comparten la misma lista de objetivos. */
+.route-section {
+  display: grid;
+  grid-template-columns: .9fr 1fr;
+  align-items: center;
+  gap: clamp(32px, 8vw, 120px);
+  padding-block: 48px 84px;
+}
+.route-intro .eyebrow, .route-map .eyebrow, #routeProgress {
+  color: #43637e;
+  font-size: .75rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.route-intro .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.route-intro h2 {
+  margin-block: 18px;
+  font-size: clamp(2rem, 3.6vw, 3.25rem);
+  font-weight: 400;
+  letter-spacing: -.045em;
+}
+.route-intro p:not(.eyebrow) {
+  max-width: 420px;
+  color: var(--slate);
+  margin-bottom: 25px;
+}
+.route-map {
+  background: linear-gradient(125deg, #eff8fe, #f3f2ff);
+  border: 1px solid #dce6f2;
+  padding: clamp(20px, 3vw, 38px);
+  border-radius: 18px;
+}
+.route-map h3, #routeQuestion {
+  font-weight: 400;
+  font-size: clamp(1.375rem, 2vw, 1.65rem);
+  letter-spacing: -.035em;
+  line-height: 1.24;
+  margin-top: 8px;
+}
+.route-options, #routeLinks {
+  display: grid;
+  gap: 9px;
+  margin-top: 20px;
+}
+.route-choice, #routeLinks a {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 12px;
+  padding: 13px 16px;
+  color: #203958;
+  background: #fff;
+  border: 1px solid #d8e3ee;
+  border-radius: 9px;
+  min-height: 50px;
+  font-size: .96rem;
+  line-height: 1.45;
+  transition: border-color .16s, background .16s, box-shadow .16s;
+}
+.route-choice svg, #routeLinks a svg {
+  width: 21px;
+  height: 21px;
+  color: #43688e;
+}
+.route-choice:hover, #routeLinks a:hover {
+  border-color: #87bcdc;
+  background: #f4fbff;
+  box-shadow: 0 3px 12px #17243c0a;
+}
+.route-launcher {
+  position: fixed;
+  z-index: 20;
+  right: max(22px, env(safe-area-inset-right));
+  bottom: max(22px, env(safe-area-inset-bottom));
+  padding: 7px 18px 7px 7px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #16263e;
+  color: #fff;
+  border: 1px solid #526682;
+  border-radius: 40px;
+  box-shadow: 0 4px 20px #0c1d3533;
+  font-size: .875rem;
+  font-weight: 600;
+}
+.route-launcher:hover { background: #263d5b; }
+.route-launcher.above-search { bottom: 150px; }
+.route-launcher span, .route-compass {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 50%;
+  background: #b6e4fa;
+  color: #183a58;
+}
+.route-launcher svg, .route-compass svg { width: 21px; height: 21px; }
+html:has(.route-dialog[open]) { overflow: hidden; }
+.route-dialog {
+  width: min(490px, calc(100% - 36px));
+  max-height: calc(100dvh - 48px);
+  background: #fff;
+  overflow: hidden;
+}
+.route-dialog[open] { display: flex; flex-direction: column; }
+.route-dialog > header, .route-dialog > footer {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 12px;
+  padding: 16px 24px;
+}
+.route-dialog > header { background: var(--navy); color: #fff; }
+.route-dialog h2 {
+  font-size: 1.06rem;
+  font-weight: 400;
+  letter-spacing: -.025em;
+}
+#closeRoute { margin-left: auto; flex: none; }
+.route-content {
+  padding: 24px 26px 28px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.route-progress { display: flex; gap: 6px; margin-bottom: 20px; }
+.route-progress span {
+  height: 4px;
+  border-radius: 6px;
+  background: #cddaea;
+  flex: 1;
+}
+.route-progress span:first-child, .route-dialog:not([data-step="goal"]) .route-progress span { background: #3787b1; }
+.route-dialog[data-step="result"] .route-progress span { background: #2e8878; }
+#routeQuestion { outline: none; }
+#routeHint { margin-top: 12px; color: #4e617a; font-size: 1rem; line-height: 1.55; }
+.route-result h4 { font: 500 1.0625rem/1.5 var(--display); margin: 22px 0 0; }
+#routeLinks { padding: 0; list-style: none; margin: 10px 0 0; }
+#routeLinks a { background: #f3f8fc; color: #185982; text-decoration: underline; text-underline-offset: 3px; }
+#routeLinks a:hover { color: #0e3952; }
+.route-notice, #routeSaved { font-size: .825rem; color: #536a81; line-height: 1.5; margin-top: 12px; }
+#routeSaved:empty { display: none; }
+#saveRoute { width: 100%; margin-top: 18px; }
+#routeSaved { color: #286852; text-align: center; }
+.route-dialog > footer { justify-content: space-between; border-top: 1px solid var(--line); padding-block: 9px; }
+.route-dialog > footer button { background: none; padding: 10px 2px; color: #314d6f; font-size: .875rem; font-weight: 600; }
+.route-dialog > footer button:hover { text-decoration: underline; text-underline-offset: 4px; }
+.footer-credits { color: #b6c4d9; font-size: .8125rem; margin-bottom: 20px; }
+.footer-credits a, .footer-legal a { text-decoration: underline; text-underline-offset: 4px; }
+.footer-legal { display: flex; gap: 10px 24px; flex-wrap: wrap; padding-block: 0 23px; font-size: .875rem; }
+.footer-bottom { padding-bottom: 84px; }
+@media (max-width: 800px) {
+  .route-section { grid-template-columns: 1fr; gap: 28px; padding-block: 28px 55px; }
+  .route-intro p:not(.eyebrow) { max-width: 580px; }
+  .route-launcher { right: 14px; bottom: max(14px, env(safe-area-inset-bottom)); }
+  .route-map { padding: 22px; }
+  .route-choice, #routeLinks a { padding: 12px; }
+}
+@media (max-width: 540px) {
+  .route-dialog { width: calc(100% - 24px); max-width: calc(100% - 24px); max-height: calc(100dvh - 26px); }
+  .route-dialog > header, .route-dialog > footer { padding: 11px 16px; gap: 8px; }
+  .route-content { padding: 19px 18px 22px; }
+  .route-dialog h2 { font-size: 1rem; }
+  .route-compass { width: 32px; height: 32px; }
+  .route-map { padding: 18px 15px; }
+  .route-launcher { font-size: .875rem; padding: 6px 14px 6px 6px; }
+  .route-launcher span { width: 32px; height: 32px; }
+  .footer-legal { gap: 12px 18px; }
+}

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d1426">
+  <meta name="description" content="TeachingHub: ideas, guías y recursos para transformar tu práctica docente. Propuesta interactiva del nuevo inicio.">
+  <title>TeachingHub — Un universo de posibilidades para enseñar</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/lexend-medium.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="orientador.css">
+  <script src="resources.js" defer></script>
+  <script src="routes.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="dark-shell" id="inicio">
+    <header class="header container">
+      <a class="brand" href="#inicio" aria-label="TeachingHub, inicio"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Teaching<span class="brand-light">Hub</span></span></a>
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#explorar">Explorar recursos</a><a href="#guias">Guías de diseño</a><a href="#rutas">Rutas guiadas</a>
+      </nav>
+      <div class="header-actions"><button class="library-button" data-library aria-label="Abrir mi biblioteca"><svg><use href="#i-bookmark"/></svg><span>Mi biblioteca</span><span class="saved-count">0</span></button><button class="menu-toggle icon-button" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav"><svg><use href="#i-menu"/></svg></button></div>
+    </header>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Navegación móvil" hidden><a href="#explorar">Explorar recursos</a><a href="#guias">Guías de diseño</a><a href="#rutas">Rutas guiadas</a></nav>
+  </div>
+    <main id="contenido">
+    <div class="dark-shell hero-stage">
+      <section class="hero container" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="little-cross" aria-hidden="true">✳</span> UN ESPACIO PARA TRANSFORMAR LA DOCENCIA</p>
+          <h1 id="heroTitle">Ideas que inspiran.<br>Clases que<br><span class="gradient-text">dejan huella.</span></h1>
+          <p class="hero-description">Explora un universo de recursos, conecta nuevas ideas y transforma la manera de enseñar.</p>
+          <div class="hero-actions"><a class="button button-sky" href="#explorar">Explorar recursos</a><button class="video-button" id="openVideo"><span class="play-icon" aria-hidden="true">▶</span> Conoce TeachingHub</button></div>
+          <div class="hero-signature"><span class="signature-line"></span><p>Busca. Encuentra. Aplica. Comparte.</p></div>
+        </div>
+        <div class="hero-universe">
+          <div class="universe-glow"></div><div class="universe-grid"></div>
+          <canvas id="universe" width="640" height="620" aria-hidden="true"></canvas>
+          <span class="orbital-label label-top">LA CREATIVIDAD CONECTA</span>
+          <span class="orbital-label label-bottom"><span class="orbit-dot" aria-hidden="true"></span> UN UNIVERSO DE POSIBILIDADES</span>
+          <button id="motionToggle" class="motion-toggle" aria-label="Pausar animación" aria-pressed="false"><svg><use href="#i-pause"/></svg></button>
+        </div>
+      </section>
+      <div class="hero-search container">
+        <div><span class="eyebrow">TU SIGUIENTE IDEA EMPIEZA AQUÍ</span><p>¿Qué quieres hacer hoy?</p></div>
+        <form id="heroSearch" class="search-form" role="search"><svg aria-hidden="true"><use href="#i-search"/></svg><label class="sr-only" for="heroQuery">Buscar en TeachingHub</label><input id="heroQuery" type="search" placeholder="Busca rúbricas, actividades o planes de clase…" autocomplete="off"><button type="submit">Buscar</button></form>
+      </div>
+  </div>
+      <section class="intent-section container" aria-label="Explorar por necesidad">
+        <p class="eyebrow">ENCUENTRA TU PUNTO DE PARTIDA</p>
+        <div class="intent-grid">
+          <button class="intent" data-intent="diseno"><span class="intent-icon cyan"><svg><use href="#i-book"/></svg></span><span>Diseñar mi curso<small>De la idea a la experiencia</small></span><span class="intent-plus" aria-hidden="true">+</span></button>
+          <button class="intent" data-intent="evaluacion"><span class="intent-icon violet"><svg><use href="#i-check"/></svg></span><span>Evaluar el aprendizaje<small>Evidencias que orientan</small></span><span class="intent-plus" aria-hidden="true">+</span></button>
+          <button class="intent" data-intent="ia"><span class="intent-icon blue"><svg><use href="#i-spark"/></svg></span><span>Explorar la IA<small>Nuevas posibilidades en clase</small></span><span class="intent-plus" aria-hidden="true">+</span></button>
+          <button class="intent" data-intent="experiencias"><span class="intent-icon mint"><svg><use href="#i-compass"/></svg></span><span>Innovar en mi clase<small>Activa la curiosidad</small></span><span class="intent-plus" aria-hidden="true">+</span></button>
+        </div>
+      </section>
+      <section id="explorar" class="explore-section container" aria-labelledby="exploreTitle">
+        <div class="section-heading"><div><p class="eyebrow">LA BIBLIOTECA DE TUS PRÓXIMAS IDEAS</p><h2 id="exploreTitle" tabindex="-1">Encuentra. Adapta.<br><span class="muted-heading">Hazlo tuyo.</span></h2></div><p>Guías, estrategias y herramientas para cada momento de tu práctica docente.</p></div>
+        <div class="catalog-toolbar"><div class="category-tabs" role="group" aria-label="Tipo de recurso"><button class="active" data-category="all" aria-pressed="true">Todos <span>27</span></button><button data-category="guias" aria-pressed="false">Guías de diseño</button><button data-category="colecciones" aria-pressed="false">Colecciones</button><button data-category="ecosistema" aria-pressed="false">Ecosistema Tec</button><button data-category="saved" aria-pressed="false"><svg aria-hidden="true"><use href="#i-bookmark"/></svg> Guardados</button></div><div class="catalog-search"><svg aria-hidden="true"><use href="#i-search"/></svg><label class="sr-only" for="catalogQuery">Filtrar recursos</label><input id="catalogQuery" type="search" placeholder="Buscar recursos…" autocomplete="off"></div></div>
+        <div class="filter-row"><div class="topic-filters" role="group" aria-label="Filtrar por tema"><button data-topic="all" class="selected" aria-pressed="true">Todos los temas</button><button data-topic="diseno" aria-pressed="false">Diseño de cursos</button><button data-topic="evaluacion" aria-pressed="false">Evaluación</button><button data-topic="ia" aria-pressed="false">IA generativa</button><button data-topic="inclusion" aria-pressed="false">Accesibilidad</button><button data-topic="experiencias" aria-pressed="false">Experiencias</button></div><span id="resultsCount" class="result-count" role="status" aria-live="polite">27 recursos</span></div>
+        <p id="libraryNote" class="library-note" hidden>Tu selección se guarda en este navegador para que puedas volver a ella.</p>
+        <div id="resourceGrid" class="resource-grid"></div>
+        <div id="emptyState" class="empty-state" hidden><svg><use href="#i-search"/></svg><h3 id="emptyTitle">Aún no encontramos ese recurso</h3><p id="emptyDescription">Prueba otra palabra o explora todos los temas.</p><button id="resetFilters" class="button button-dark">Ver todos los recursos</button></div>
+        <div class="load-more-wrap"><button id="loadMore" class="button button-outline">Explorar más recursos <span id="remainingCount">21</span><svg aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+        <noscript><p>Activa JavaScript para buscar y guardar recursos. Puedes visitar el <a href="https://tecmx.sharepoint.com/sites/TeachingHub/Paginas/index.aspx">TeachingHub actual</a>.</p></noscript>
+      </section>
+      <section id="guias" class="guide-section container" aria-labelledby="guideTitle">
+        <div class="guide-panel"><div class="guide-copy"><p class="eyebrow sky">DEL DISEÑO A LA PRÁCTICA</p><h2 id="guideTitle">Tu próximo curso.<br>Un paso más cerca.</h2><p>Una guía para conectar cada decisión: desde la planeación didáctica hasta la revisión final de tu curso.</p><a class="button button-sky" href="https://tecmx.sharepoint.com/sites/TeachingHub/Paginas/procesos/Guias.aspx" target="_blank" rel="noopener noreferrer">Explorar la guía Plan 2026</a><div class="guide-other"><span>También para:</span><a href="https://tecmx.sharepoint.com/sites/TeachingHub/Paginas/procesos/posgrado/default.aspx" target="_blank" rel="noopener noreferrer">Posgrado</a><a href="https://tecmx.sharepoint.com/sites/TeachingHub/Paginas/procesos/profesional/default.aspx" target="_blank" rel="noopener noreferrer">Plan 2019</a></div></div><div class="guide-path"><div class="path-orbit" aria-hidden="true"></div><p class="eyebrow">DA FORMA A TU CURSO</p><div class="path-step"><span><svg><use href="#i-compass"/></svg></span><div><h3>Planea con intención</h3><p>Define el rumbo del aprendizaje.</p></div></div><div class="path-step"><span><svg><use href="#i-grid"/></svg></span><div><h3>Diseña la experiencia</h3><p>Conecta actividades, recursos y evaluación.</p></div></div><div class="path-step"><span><svg><use href="#i-book"/></svg></span><div><h3>Llévala a Canvas</h3><p>Organiza el entorno de tu curso.</p></div></div><div class="path-step"><span><svg><use href="#i-check"/></svg></span><div><h3>Revisa y mejora</h3><p>Cuida cada detalle antes de comenzar.</p></div></div></div></div>
+      </section>
+      <section id="rutas" class="route-section container" aria-labelledby="routesTitle">
+        <div class="route-intro">
+          <p class="eyebrow"><svg aria-hidden="true"><use href="#i-route"/></svg> Rutas guiadas</p>
+          <h2 id="routesTitle">¿Por dónde<br><span class="muted-heading">empezar?</span></h2>
+          <p>Elige un objetivo y luego una tarea para tu clase. En dos pasos tendrás una sugerencia práctica y una selección de recursos de TeachingHub.</p>
+          <button class="button button-dark" data-route-start aria-haspopup="dialog">
+            <svg aria-hidden="true"><use href="#i-compass"/></svg> Encuentra tu ruta
+          </button>
+        </div>
+        <div class="route-map">
+          <p class="eyebrow">Paso 1 de 2</p>
+          <h3>¿Qué quieres lograr?</h3>
+          <div id="routeShortcuts" class="route-options"></div>
+        </div>
+      </section>
+      <section class="ecosystem-section container" aria-labelledby="ecosystemTitle"><div><p class="eyebrow">MÁS CONEXIONES, MÁS POSIBILIDADES</p><h2 id="ecosystemTitle">El ecosistema que te acompaña.</h2></div><div class="ecosystem-links"><a href="https://biblioteca.tec.mx/Inicio/innovacioneducativa" target="_blank" rel="noopener noreferrer">Biblioteca<span>Recursos para enseñar</span></a><a href="https://edutools.tec.mx/" target="_blank" rel="noopener noreferrer">EduTools<span>Tecnología educativa</span></a><a href="https://videolab.tec.mx/es" target="_blank" rel="noopener noreferrer">VideoLab<span>Ideas en movimiento</span></a><a href="https://ceddie.tec.mx/es" target="_blank" rel="noopener noreferrer">CEDDIE<span>Desarrollo docente</span></a><button data-ecosystem>Todo el ecosistema<span>Explora los 10 sitios</span></button></div></section>
+    </main>
+    <footer class="footer"><div class="container"><div class="footer-top"><a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Teaching<span class="brand-light">Hub</span></span></a><p>La próxima gran idea<br>puede empezar contigo.</p><img src="assets/logo-tec-blanco.svg" width="168" height="45" alt="Tecnológico de Monterrey"></div>
+      <p class="footer-credits">Dirección de Innovación Educativa y Aprendizaje Digital<br>
+        Vicerrectoría de Innovación Educativa y Normatividad Académica del
+        <a href="https://tec.mx/" target="_blank" rel="noopener noreferrer">Tecnológico de Monterrey</a>
+      </p>
+      <nav class="footer-legal" aria-label="Contacto y avisos">
+        <a href="https://tecmx.sharepoint.com/sites/TeachingHub/Paginas/contacto.aspx" target="_blank" rel="noopener noreferrer">Contacto</a>
+        <a href="https://tec.mx/es/aviso-legal" target="_blank" rel="noopener noreferrer">Aviso legal</a>
+        <a href="https://tec.mx/es/politicas-de-privacidad-del-tecnologico-de-monterrey" target="_blank" rel="noopener noreferrer">Políticas de privacidad</a>
+        <a href="https://tec.mx/es/avisos-de-privacidad" target="_blank" rel="noopener noreferrer">Aviso de privacidad</a>
+      </nav>
+      <div class="footer-bottom"><span>Propuesta de rediseño · Diciembre 2026</span><span>Ideas creativas. Prácticas que inspiran.</span><button id="aboutProposal">Sobre esta muestra</button></div></div></footer>
+    <button class="route-launcher" data-route-start aria-haspopup="dialog">
+      <span><svg aria-hidden="true"><use href="#i-route"/></svg></span> Encuentra tu ruta
+    </button>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <dialog id="routeDialog" class="route-dialog" aria-labelledby="routeTitle">
+      <header>
+        <span class="route-compass"><svg aria-hidden="true"><use href="#i-route"/></svg></span>
+        <h2 id="routeTitle">Orientador de recursos</h2>
+        <button type="button" id="closeRoute" class="icon-button" aria-label="Cerrar orientador"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+      </header>
+      <div class="route-content">
+        <div class="route-progress" aria-hidden="true"><span></span><span></span></div>
+        <p class="eyebrow" id="routeProgress"></p>
+        <h3 id="routeQuestion" tabindex="-1" aria-describedby="routeProgress"></h3>
+        <p id="routeHint"></p>
+        <div class="route-options" id="routeChoices"></div>
+        <div class="route-result" id="routeResult" hidden>
+          <h4>Recursos sugeridos</h4>
+          <ul id="routeLinks"></ul>
+          <p class="route-notice">Los enlaces se abren en otra pestaña. Algunos requieren tu cuenta del Tec.</p>
+          <button type="button" id="saveRoute" class="button button-dark"></button>
+          <p id="routeSaved" role="status"></p>
+        </div>
+      </div>
+      <footer id="routeActions" hidden>
+        <button type="button" id="routeBack">Volver</button>
+        <button type="button" id="routeReset">Elegir otro objetivo</button>
+      </footer>
+    </dialog>
+    <dialog id="videoDialog" class="video-dialog" aria-labelledby="videoTitle"><div class="modal-heading"><h2 id="videoTitle">Conoce TeachingHub</h2><button class="icon-button" data-close-video aria-label="Cerrar video"><svg><use href="#i-close"/></svg></button></div><div id="videoContainer"></div></dialog>
+    <dialog id="proposalDialog" class="proposal-dialog" aria-labelledby="proposalTitle">
+      <div class="modal-heading"><h2 id="proposalTitle">Una nueva experiencia TeachingHub</h2><button id="closeProposal" class="icon-button" aria-label="Cerrar información"><svg><use href="#i-close"/></svg></button></div>
+      <p>Esta propuesta reúne las 27 guías, colecciones y sitios del ecosistema Tec que ya ofrece TeachingHub.</p>
+      <ul>
+        <li><strong>El buscador y los filtros</strong> permiten explorar los recursos por tema y tipo.</li>
+        <li><strong>Mi biblioteca</strong> conserva tus favoritos en este navegador.</li>
+        <li><strong>El orientador de recursos</strong> ofrece rutas preestablecidas. Al elegir un objetivo y una tarea, verás un consejo y los materiales seleccionados para esa ruta.</li>
+      </ul>
+      <p>Algunos recursos requieren tu cuenta institucional.</p>
+      <p class="proposal-references">El diseño se inspira en <a href="https://www.lapa.ninja/post/vwlab/" target="_blank" rel="noopener noreferrer">VWLAB</a> y <a href="https://syntax.tailwindui.com/" target="_blank" rel="noopener noreferrer">Syntax</a>.</p>
+    </dialog>
+    <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+      <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v15"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4zM20 2v4m-2-2h4"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m8 12 3 3 5-6"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5z"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20 4 12C-2 5 7-1 12 6 17-1 26 5 20 12Z"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 4 12 8-12 8z"/></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.5 6H17a3 3 0 0 1 0 6H7a3 3 0 0 0 0 6h9.5"/></symbol>
+    </defs></svg>
+</body>
+</html>
